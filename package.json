@@ -1,0 +1,23 @@
+{
+  "name": "pizzaria",
+  "version": "1.0.0",
+  "description": "Sistema de Gerenciamento de Pizzaria",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "watch": "tsc -w",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["pizzaria", "typescript", "cli", "management"],
+  "author": "Andre Lopes",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^22.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}

@@ -1,0 +1,6 @@
+id,nome,tipo,preco,descricao,disponivel,categoria,tamanhos,ingredientes,volume,temperatura,peso,porcoes
+"2587196a-a472-4b78-8590-e0d196d78c95","Margherita","pizza","0","Molho de tomate, mozzarella e manjericão","true","Tradicional","{""P"":25.9,""M"":35.9,""G"":45.9,""GG"":55.9}","[""Molho de tomate"",""Mozzarella"",""Manjericão""]","","","",""
+"e5d617c6-8e93-4df6-ad4d-26f33afa5aed","Pepperoni","pizza","0","Molho de tomate, mozzarella e pepperoni","true","Tradicional","{""P"":29.9,""M"":39.9,""G"":49.9,""GG"":59.9}","[""Molho de tomate"",""Mozzarella"",""Pepperoni""]","","","",""
+"16e74c3b-ece6-40ca-967a-c2fd36e4dc7e","Coca-Cola","bebida","5.5","","true","","","","350ml","gelada","",""
+"d77b3771-e0ba-4ee6-9243-d6151dde4fa7","Água Mineral","bebida","3","","true","","","","500ml","natural","",""
+"da659ba9-fda6-4b17-a71b-20819f5e99a5","Pudim","sobremesa","8.9","Pudim de leite condensado","true","","","","","","120g",""

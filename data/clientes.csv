@@ -1,0 +1,2 @@
+id,nome,telefone,email,endereco.rua,endereco.numero,endereco.bairro,endereco.cidade,endereco.cep,endereco.complemento,dataCadastro,historicoCompras
+"6f9ee37a-13cd-4b67-ba18-fb7c48b4ce3c","andre","(11) 95429-1628","teste@gmail.com","teste","324","teste","teste","33333-333","este","2025-09-18T23:01:06.225Z","[""GNFCM7""]"
