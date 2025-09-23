@@ -2,7 +2,7 @@
 
 Participantes:
     - André Vitor Lopes. RA 2504686.
-    - Igor Aparecido Soares da silva. RA 2304073.
+    - Igor Aparecido Soares Lacerda. RA 2304073.
     - João Pedro Gomes Ribeiro. RA 2506322.
     - Erick de Souza Cardoso. RA 2512307.
 
