@@ -6,6 +6,9 @@ Participantes:
     - João Pedro Gomes Ribeiro. RA 2506322.
     - Erick de Souza Cardoso. RA 2512307.
 
+### Diagrama
+
+![alt text](image.png)
 
 O sistema de gerenciamento de pizzaria funciona através do terminal com um loop de menu infinito, permitindo que o usuário navegue entre diferentes menus para gerenciar clientes, produtos e pedidos. Cada menu oferece opções específicas para listar, adicionar, editar e remover itens, bem como funcionalidades adicionais como aplicar promoções e gerar relatórios.
 
